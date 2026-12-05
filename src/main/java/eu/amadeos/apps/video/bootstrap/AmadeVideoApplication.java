@@ -14,7 +14,7 @@ public final class AmadeVideoApplication {
     }
 
     public static void main(String[] args) {
-        AmadeApplication.launch(APP, injector -> injector.getInstance(MainPresenter.class).start(List.of(args)),
+        AmadeApplication.launchSingle(APP, args, injector -> injector.getInstance(MainPresenter.class).start(List.of(args)),
                 new VideoModule());
     }
 }
